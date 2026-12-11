@@ -28,7 +28,7 @@ Transcription runs locally and can be used directly from the CLI (see “Usage w
 
    ```text
    Clone https://github.com/stuermerr/local-meeting-debrief and follow its README to set up transcription for me.
-   Guide me through the Hugging Face account, pyannote model access, and read-token setup with simple numbered steps and direct website links. Explain one step at a time and wait when I need to sign in or accept conditions.
+   Guide me through the Hugging Face account, pyannote model access, and read-token setup with simple numbered steps and direct website links. For pyannote, tell me to scroll down to the "You need to agree to share your Hugging Face information" section. Explain one step at a time and wait when I need to sign in or accept conditions.
    Have me save HF_TOKEN locally in .env; never ask me to paste the token into chat. Preserve existing .env entries.
    Check the prerequisites, install dependencies, prepare the models, and tell me when setup is verified or what is blocking it.
    ```
