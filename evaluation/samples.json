@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "samples": [
+    {
+      "sample_id": "ami-ES2002a-0000-0600",
+      "corpus": "AMI Meeting Corpus manual annotations 1.6.2",
+      "item_id": "ES2002a",
+      "language": "en",
+      "speaker_count": 4,
+      "start_seconds": 0,
+      "end_seconds": 600,
+      "provenance_url": "https://groups.inf.ed.ac.uk/ami/download/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "AMI Consortium (2017), AMI Meeting Corpus, ES2002a; manual annotations 1.6.2. Changes: 0–600 s clip and lexical JSON conversion.",
+      "reference_origin": "human",
+      "speaker_timing_available": true,
+      "media": {
+        "url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002a/audio/ES2002a.Mix-Headset.wav",
+        "filename": "ES2002a.Mix-Headset.wav",
+        "sha256": "9c76866990fcc8b84006dc32d273ad99df439090b748ebe72103bb78c3216ee7",
+        "access": "download",
+        "member": null,
+        "checksum_origin": "locally measured from public download"
+      },
+      "annotation": {
+        "url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+        "filename": "ami_public_manual_1.6.2.zip",
+        "sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+        "access": "download",
+        "member": null,
+        "checksum_origin": "locally measured from public download"
+      },
+      "annotation_format": "ami-words",
+      "clip_sha256": "6e8ac7e16c6be59750b886f9e4cf25dd7d77f4ea548ec468fb91692f9fea1cb3",
+      "reference_path": "evaluation/references/ami-ES2002a-0000-0600.json",
+      "reference_sha256": "7bd1d7d05928610953523e81a4a1cc168ddff919ca276e3daf206ef6e42a12c5",
+      "manual_instructions": ""
+    },
+    {
+      "sample_id": "bematac-2012-01-19-A-0000-0540",
+      "corpus": "BeMaTaC L1, EXMARaLDA archive (2014 member timestamps)",
+      "item_id": "2012-01-19-A",
+      "language": "de",
+      "speaker_count": 2,
+      "start_seconds": 0,
+      "end_seconds": 540,
+      "provenance_url": "https://hu.berlin/bematac",
+      "license": "CC BY (source paper); CC BY 3.0 in DAKODA metadata",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Sauer, Simon and Anke Lüdeling (2016), Flexible Multi-Layer Spoken Dialogue Corpora, International Journal of Corpus Linguistics 21(3), 419–438. BeMaTaC L1, document 2012-01-19-A. Changes: 0–540 s clip, diplomatic lexical JSON conversion, opaque speaker IDs; personal metadata omitted.",
+      "reference_origin": "human",
+      "speaker_timing_available": true,
+      "media": {
+        "url": "https://hu.berlin/bematac-download",
+        "filename": "bematac-l1-wav.zip",
+        "sha256": "4151da8ecd068d38d1e0be7bebe47626af8e8cfc82c00d08789f713c3bf5826b",
+        "access": "manual",
+        "member": "2012-01-19-A.wav",
+        "checksum_origin": "locally measured user-provided archive; NOT publisher-issued or upstream reverified"
+      },
+      "annotation": {
+        "url": "https://hu.berlin/bematac-download",
+        "filename": "bematac-l1.zip",
+        "sha256": "9902a1dd0967c26f269e34b69253e8737ba6f7919a44a17098ead70e75c84803",
+        "access": "manual",
+        "member": "2012-01-19-A.exb",
+        "checksum_origin": "locally measured user-provided archive; NOT publisher-issued or upstream reverified"
+      },
+      "annotation_format": "exmaralda-dipl",
+      "clip_sha256": "ce9c8fd4f179e87fd615a6fdcd17ee1dbffaba40388141ca9d6189d138706c05",
+      "reference_path": "evaluation/references/bematac-2012-01-19-A-0000-0540.json",
+      "reference_sha256": "a9594614e3d38002b4b81d41078865e6d80dfa2b2b45b443576292d07bbe31ca",
+      "manual_instructions": "Open the authoritative BeMaTaC download landing page in your browser and obtain the L1 WAV and EXMARaLDA archives through permitted access. Save them locally as sources/bematac-l1-wav.zip and sources/bematac-l1.zip beneath --recordings. These are local names, not asserted upstream filenames. Required members: 2012-01-19-A.wav and 2012-01-19-A.exb. SHA-256 anchors are locally measured from supplied archives; upstream checksum verification remains outstanding. If the provider serves different bytes, do not overwrite pins without reviewing the source and regenerating references. Never automate login or solve access challenges."
+    }
+  ]
+}

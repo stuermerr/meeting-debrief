@@ -1,0 +1,31 @@
+.worktrees/
+.cache/audio-transcriptions/
+.models
+outputs/
+
+# Recording media
+recordings/**
+!recordings/.gitkeep
+
+# Keep evaluation metadata and permitted normalized references.
+!evaluation/samples.json
+!evaluation/references/
+!evaluation/references/**
+
+# Python tooling
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Downloaded source archives and temporary evaluation clips
+evaluation/sources/
+evaluation/**/*.wav
+evaluation/**/*.mp3
+
+# Local credentials
+.env
+
+# Private Deepgram spike notes and local runner
+docs/deepgram-spike-2026-12-10.md
+docs/deepgram-spike-kurzbericht-2026-12-10.html
+scripts/deepgram_spike.py
